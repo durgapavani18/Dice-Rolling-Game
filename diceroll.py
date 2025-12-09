@@ -8,7 +8,7 @@ def dice_roll(sides):
         else:
             return random.randint(1, sides)
 while game_over:
-    user_input = input("Do you want to roll a die? (yes/no): ").strip().lower()
+    user_input = input("Do you wanna to roll a die? (yes/no): ").strip().lower()
     if user_input == 'yes':
         sides = int(input("Enter the number of sides on the die: "))
         result = dice_roll(sides)
